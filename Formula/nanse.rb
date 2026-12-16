@@ -3,23 +3,23 @@
 class Nanse < Formula
   desc "nanse local tool connector — run AI agent tools on your machine"
   homepage "https://nanse.ai"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nanse-ai/cli/releases/download/cli-v0.1.3/nanse-aarch64-apple-darwin"
-      sha256 "ddf0597c2f1730518aaae813b3a0b60aadd82126017fe624baffb5978c94b40f"
+      url "https://github.com/nanse-ai/cli/releases/download/cli-v0.1.4/nanse-aarch64-apple-darwin"
+      sha256 "f3f2b7dc4fd80c1bc3fc7baf1005c2b6e19102b83e597d9ebea74dc4edce1267"
     else
-      url "https://github.com/nanse-ai/cli/releases/download/cli-v0.1.3/nanse-x86_64-apple-darwin"
-      sha256 "234bb725d0b298267c7a387c92a768238aad44776cc6af0b12946d09e7b34989"
+      url "https://github.com/nanse-ai/cli/releases/download/cli-v0.1.4/nanse-x86_64-apple-darwin"
+      sha256 "d2696cd6303a72398ab2e6e81ea371496db74c51d91e08f081abd26b25436d79"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/nanse-ai/cli/releases/download/cli-v0.1.3/nanse-x86_64-unknown-linux-gnu"
-      sha256 "e6835d97a323a47cf7746111fba225426e4a3e1fcd58d8e4b27e85167f85d49c"
+      url "https://github.com/nanse-ai/cli/releases/download/cli-v0.1.4/nanse-x86_64-unknown-linux-gnu"
+      sha256 "3eab08e15b58cf4c00990b593b335ac354577915eb39406933786ca864bd7db0"
     end
   end
 
